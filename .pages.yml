@@ -7,61 +7,95 @@ content:
     label: Announcements
     type: file
     path: _data/announcements.yml
-    list: true
+    list:
+      collapsible:
+        collapsed: true
+        summary: "{title}"
     fields:
-      - { name: label, label: "Small label (e.g. Due Feb 19, Now open)", type: string }
-      - { name: title, label: Title, type: string, required: true }
-      - { name: text, label: One sentence, type: string }
-      - { name: link, label: Link, type: string }
-      - { name: link_text, label: Link text, type: string, default: Details }
-      - { name: ends, label: "Stop showing after", type: date, required: true }
-  - name: events
-    label: Calendar events (This Week)
-    type: file
-    path: _data/events.yml
-    list: true
-    fields:
-      - { name: date, label: Date, type: date, required: true }
-      - { name: time, label: "Time (e.g. 9:30 AM or All day)", type: string }
-      - { name: name, label: Event, type: string, required: true }
-      - { name: where, label: Where, type: string }
-      - { name: points, label: Counts for points, type: boolean }
+      - name: title
+        label: Headline
+        type: string
+        required: true
+        description: "The big bold line. Keep it short, e.g. Apply for graduation"
+      - name: text
+        label: Details
+        type: string
+        description: "One short sentence under the headline (optional)"
+      - name: label
+        label: Tag above the headline
+        type: string
+        description: "Tiny all-caps line on top, usually a deadline. e.g. Due Feb 19, Now open, Order by Jan 29 (optional)"
+      - name: link_text
+        label: Button words
+        type: string
+        default: Learn more
+        description: "What the clickable link says, e.g. Register, Order, Details"
+      - name: link
+        label: Button goes to
+        type: string
+        description: "Paste the web address. Leave blank for no button."
+      - name: starts
+        label: Start showing on
+        type: date
+        description: "Leave blank to show it right away"
+      - name: ends
+        label: Stop showing after
+        type: date
+        required: true
+        description: "It disappears from the site the day after this. Only 3 show at once (soonest deadline first)."
   - name: points
-    label: Point opportunities
+    label: Any-time point opportunities
     type: file
     path: _data/points.yml
-    list: true
+    list:
+      collapsible:
+        collapsed: true
+        summary: "{name}"
     fields:
-      - { name: name, label: Opportunity, type: string, required: true }
-      - { name: date, label: "Date (leave blank for any time)", type: date }
-      - { name: time, label: Time, type: string }
-      - { name: where, label: Where or details, type: string }
+      - name: name
+        label: Opportunity
+        type: string
+        required: true
+        description: "Only for things students can do any time, like tabling. Anything with a date goes on the Outlook calendar instead and shows up on the site by itself."
+      - { name: where, label: Details, type: string, description: "One short line, e.g. Sign up, pick up the kit from Mrs. Linder, then log your points" }
       - { name: points, label: Points, type: number }
-      - { name: link, label: Sign-up link, type: string }
-      - { name: button, label: Button text, type: string, default: Sign up }
+      - { name: button, label: Button words, type: string, default: Sign up }
+      - { name: link, label: Button goes to, type: string, description: "Paste the web address. Leave blank for no button." }
   - name: jobs
     label: Jobs + Internships
     type: file
     path: _data/jobs.yml
-    list: true
+    list:
+      collapsible:
+        collapsed: true
+        summary: "{title} · {company}"
     fields:
-      - { name: id, label: "Posting ID (next number, e.g. J-032)", type: string, required: true }
       - { name: title, label: Job title, type: string, required: true }
-      - { name: company, label: Company, type: string }
-      - { name: location, label: Location, type: string }
+      - { name: company, label: Company, type: string, required: true }
+      - { name: location, label: Location, type: string, description: "City, or Remote" }
       - name: type
         label: Type
         type: select
-        options: { values: [Full-time, Internship, Summer internship, Part-time, Other] }
-      - { name: deadline, label: "Apply by (blank = rolling)", type: date }
-      - { name: link, label: Apply link, type: string }
+        required: true
+        options: { values: [Full-time, Internship] }
+      - { name: description, label: Notes, type: text, description: "Optional. Apply-by date, requirements, who to contact, etc. Shows under the job on the site." }
+      - { name: show_until, label: Show on site until, type: date, description: "The job disappears from the site after this date. Leave blank to keep it up until you set Status to Closed." }
+      - { name: link, label: Job posting URL, type: string, description: "Paste the link where students apply." }
       - { name: posted, label: Date posted, type: date }
-      - { name: active, label: "Show on site (turn off instead of deleting)", type: boolean, default: true }
+      - name: status
+        label: Status
+        type: select
+        default: Open
+        options: { values: [Open, Closed] }
+        description: "Set to **Closed** when the role is filled or no longer taking applications. Closed jobs leave the site but stay in the jobs download for reporting."
   - name: birthdays
     label: Birthdays
     type: file
     path: _data/birthdays.yml
-    list: true
+    list:
+      collapsible:
+        collapsed: true
+        summary: "{name}"
     fields:
       - { name: name, label: Name, type: string, required: true }
       - name: month
@@ -83,59 +117,31 @@ content:
               - { value: 11, label: November }
               - { value: 12, label: December }
       - { name: day, label: Day, type: number, required: true, options: { min: 1, max: 31 } }
-  - name: speakers
-    label: Speaker Series
-    type: file
-    path: _data/speakers.yml
-    list: true
-    fields:
-      - { name: date, label: Friday, type: date, required: true }
-      - { name: speaker, label: Speaker, type: string }
-      - { name: company, label: Company, type: string }
-      - { name: focus, label: "Focus (e.g. Development)", type: string }
-      - { name: lunch, label: "Lunch group (names, comma separated)", type: text }
-      - { name: liaisons, label: Liaisons, type: string }
-  - name: sessions
-    label: Class sessions (ARGUS + career)
-    type: file
-    path: _data/sessions.yml
-    list: true
-    fields:
-      - { name: date, label: Date, type: date, required: true }
-      - { name: title, label: Session, type: string, required: true }
-      - { name: note, label: Note, type: string }
-      - name: kind
-        label: Tag
-        type: select
-        options: { values: [ARGUS, Career, Other] }
-  - name: club_events
-    label: Aggie RE Club events
-    type: file
-    path: _data/club_events.yml
-    list: true
-    fields:
-      - { name: date, label: Date, type: date, required: true }
-      - { name: time, label: Time, type: string }
-      - { name: name, label: Event, type: string, required: true }
-      - { name: where, label: Where, type: string }
-      - { name: points, label: Counts for points, type: boolean }
   - name: people
     label: People (Resources page)
     type: file
     path: _data/people.yml
-    list: true
+    list:
+      collapsible:
+        collapsed: true
+        summary: "{name}"
     fields:
       - name: group
-        label: Shows under
+        label: Section on the Resources page
         type: select
-        options: { values: [Career, Advising, Staff, Leadership] }
+        required: true
+        options:
+          values:
+            - { value: Career, label: Career help }
+            - { value: Advising, label: Academics + advising }
+            - { value: Staff, label: Program staff }
+            - { value: Leadership, label: Student leadership }
       - { name: name, label: Name, type: string, required: true }
-      - { name: role, label: Role, type: string }
-      - { name: org, label: "Office or department (optional)", type: string }
+      - { name: role, label: Title, type: string, description: "e.g. Assistant Program Director, Cohort President" }
+      - { name: org, label: Office or department, type: string, description: "Optional, e.g. Career Management Center · Mays" }
       - { name: email, label: Email, type: string }
-      - { name: link, label: "Booking link (optional)", type: string }
-      - { name: link_text, label: Booking link text, type: string }
-      - { name: photo, label: "Headshot (optional, square)", type: image }
+      - { name: link, label: Booking link, type: string, description: "Optional. A Calendly or Bookings link. Shows as **Book a time**." }
+      - { name: photo, label: Headshot, type: image, description: "Optional. A square photo works best. Without one, their initials show." }
   - name: links
     label: Link lists
     type: file
@@ -143,48 +149,77 @@ content:
     fields:
       - name: job_boards
         label: Job boards
+        description: "Resources page, under Job Boards."
         type: object
-        list: true
-        fields: [ { name: label, label: Text, type: string }, { name: url, label: Link, type: string } ]
+        list:
+          collapsible:
+            collapsed: true
+            summary: "{label}"
+        fields:
+          - { name: label, label: Label, type: string, required: true }
+          - { name: url, label: Web address, type: string, required: true }
       - name: academics
         label: Academics links
+        description: "Resources page, under Academics + Advising."
         type: object
-        list: true
-        fields: [ { name: label, label: Text, type: string }, { name: url, label: Link, type: string } ]
+        list:
+          collapsible:
+            collapsed: true
+            summary: "{label}"
+        fields:
+          - { name: label, label: Label, type: string, required: true }
+          - { name: url, label: Web address, type: string, required: true }
       - name: liaison_kit
         label: Liaison kit
+        description: "FINC 671 page, under Liaison Kit."
         type: object
-        list: true
-        fields: [ { name: label, label: Text, type: string }, { name: url, label: Link, type: string } ]
+        list:
+          collapsible:
+            collapsed: true
+            summary: "{label}"
+        fields:
+          - { name: label, label: Label, type: string, required: true }
+          - { name: url, label: Web address, type: string, required: true }
       - name: good_to_know
         label: Good to know
+        description: "Resources page, under Good to Know."
         type: object
-        list: true
-        fields: [ { name: label, label: Text, type: string }, { name: url, label: Link, type: string } ]
+        list:
+          collapsible:
+            collapsed: true
+            summary: "{label}"
+        fields:
+          - { name: label, label: Label, type: string, required: true }
+          - { name: url, label: Web address, type: string, required: true }
   - name: settings
     label: Site settings
     type: file
     path: _data/settings.yml
     fields:
-      - { name: semester_name, label: "Semester (e.g. Spring 2027)", type: string }
-      - { name: semester_start, label: Monday of week 1, type: date }
+      - { name: semester_name, label: Semester, type: string, description: "Shows at the top of the home page, e.g. Spring 2027" }
+      - { name: semester_start, label: First Monday of the semester, type: date, description: "The home page counts Week 1, Week 2… from this date." }
       - name: breaks
         label: Breaks
+        description: "Weeks that show a name instead of a number, like Spring Break."
         type: object
-        list: true
+        list:
+          collapsible:
+            collapsed: true
+            summary: "{label}"
         fields: [ { name: label, label: Name, type: string }, { name: start, label: Starts, type: date }, { name: end, label: Ends, type: date } ]
-      - { name: hero_image, label: "Hero photo (wide, about 2000px)", type: image }
-      - { name: calendar_url, label: Outlook calendar web link (HTML), type: string }
-      - { name: calendar_ics, label: Outlook calendar subscribe link (ICS), type: string }
-      - { name: points_form, label: Points form link, type: string }
-      - { name: job_report_form, label: Job/internship report form link, type: string }
-      - { name: lunch_signup, label: Lunch + liaison sign-up link, type: string }
+      - { name: hero_image, label: Home page banner photo, type: image, description: "A wide photo, about 2000px across." }
+      - { name: points_form, label: Log Points form, type: string, description: "The form students use to log points. Used by the Log Points button." }
+      - { name: points_sheet, label: Point opportunities sign-up sheet, type: string, description: "This semester's points sign-up Excel. Every points **Sign up** button goes here. New link each semester." }
+      - { name: lunch_signup, label: Speaker Series lunch + liaison sheet, type: string, description: "This semester's lunch and liaison Excel. New link each semester." }
+      - { name: job_report_form, label: Employment report form, type: string, description: "Used by the Report a Job or Internship button." }
       - { name: club_join, label: Aggie RE Club join form, type: string }
       - { name: club_site, label: Aggie RE Club website, type: string }
-      - { name: photos_url, label: Program photos folder, type: string }
-      - { name: photos_upload, label: Photo upload link, type: string }
       - { name: linkedin, label: MRE LinkedIn, type: string }
-      - { name: pay_intern, label: Avg. internship pay, type: string }
-      - { name: pay_fulltime, label: Avg. full-time pay, type: string }
-      - { name: pay_updated, label: Pay numbers updated, type: string }
-      - { name: ga_hours, label: GA office hours, type: string }
+      - { name: photos_url, label: Program photos folder, type: string, description: "Optional. Leave blank to hide the link on the Resources page." }
+      - { name: photos_upload, label: Photo upload link, type: string, description: "Optional. Leave blank to hide the link on the Resources page." }
+      - { name: pay_intern, label: Avg. internship pay, type: string, description: "Resources page, e.g. $28/hr" }
+      - { name: pay_fulltime, label: Avg. full-time pay, type: string, description: "Resources page, e.g. $85,700" }
+      - { name: pay_updated, label: Pay numbers as of, type: string, description: "e.g. Fall 2026" }
+      - { name: ga_hours, label: GA office hours, type: string, description: "Resources page." }
+      - { name: calendar_url, label: Outlook calendar web link, type: string, description: "**Don't change** unless the calendar is republished. Used by Full Calendar." }
+      - { name: calendar_ics, label: Outlook calendar feed link (ICS), type: string, description: "**Don't change** unless the calendar is republished. The site reads all events from this." }

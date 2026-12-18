@@ -15,10 +15,10 @@ hero_sub: Career help, advising, and people to know
 </section>
 <section class="mre-card" aria-labelledby="offer-h">
 <div class="mre-card__hd"><h2 id="offer-h">Got an Offer?</h2></div>
-<div class="mre-card__body"><p>Accepted an internship or full-time role? Report it so the program can track placement. If you found it through an MRE posting, include its ID (like J-031).</p>
+<div class="mre-card__body"><p>Accepted an internship or full-time role? Report it so the program can track placement. If you found it through a posting on this site, say which company and role.</p>
 <div class="mre-actions"><a class="mre-btn" href="{{ site.data.settings.job_report_form }}">Report a job or internship</a></div></div>
 <div class="mre-stats"><div class="mre-stat"><small>Avg. internship pay</small><strong>{{ site.data.settings.pay_intern }}</strong></div><div class="mre-stat"><small>Avg. full-time pay</small><strong>{{ site.data.settings.pay_fulltime }}</strong></div></div>
-<p class="mre-asof">Use these when an offer comes in low. Updated {{ site.data.settings.pay_updated }}.</p>
+<p class="mre-asof">Use these when an offer comes in low. Updated {{ site.data.settings.pay_updated }}. · <a href="{{ '/jobs.csv' | relative_url }}" download>Download all job postings (Excel)</a></p>
 </section>
 </div>
 
@@ -59,8 +59,8 @@ hero_sub: Career help, advising, and people to know
 <div class="mre-card__hd"><h2 id="gk-h">Good to Know</h2></div>
 <div class="mre-links">
 {% for l in site.data.links.good_to_know %}<a href="{{ l.url }}" target="_blank" rel="noopener">{{ l.label }} <span>→</span></a>
-{% endfor %}<a href="{{ site.data.settings.photos_url }}">Program photos <span>→</span></a>
-<a href="{{ site.data.settings.photos_upload }}">Upload your photos <span>→</span></a>
+{% endfor %}{% if site.data.settings.photos_url and site.data.settings.photos_url != "#" %}<a href="{{ site.data.settings.photos_url }}">Program photos <span>→</span></a>
+{% endif %}{% if site.data.settings.photos_upload and site.data.settings.photos_upload != "#" %}<a href="{{ site.data.settings.photos_upload }}">Upload your photos <span>→</span></a>{% endif %}
 </div>
 </section>
 </div>

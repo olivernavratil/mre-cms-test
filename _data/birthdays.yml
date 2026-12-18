@@ -1,6 +1,3 @@
-- name: Oliver Navratil
-  month: "11"
-  day: 16
-- name: Johnny Beans
-  month: "12"
-  day: 18
+# Name and birthday. The home page shows anyone with a birthday this week.
+- { name: "SAMPLE Student", month: 1, day: 20 }
+- { name: "SAMPLE Student", month: 1, day: 23 }

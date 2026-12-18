@@ -85,15 +85,15 @@
   var ann = $("ann");
   if (ann) {
     var list = (data.announcements || []).filter(function (a) {
-      var e = parseDate(a.ends); return !e || e >= today;
+      var s = parseDate(a.starts), e = parseDate(a.ends); return (!s || s <= today) && (!e || e >= today);
     }).sort(function (a, b) {
       var ea = parseDate(a.ends), eb = parseDate(b.ends);
       return (ea ? ea.getTime() : Infinity) - (eb ? eb.getTime() : Infinity);
     }).slice(0, 3);
     ann.innerHTML = list.map(function (a) {
-      return '<div class="mre-ann__item"><div class="mre-ann__label">' + esc(a.label) + '</div><div class="mre-ann__title">' + esc(a.title) +
+      return '<div class="mre-ann__item">' + (a.label ? '<div class="mre-ann__label">' + esc(a.label) + "</div>" : "") + '<div class="mre-ann__title">' + esc(a.title) +
         "</div>" + (a.text ? "<p>" + esc(a.text) + "</p>" : "") +
-        (a.link ? '<a href="' + esc(safeUrl(a.link)) + '">' + esc(a.link_text || "Details") + " →</a>" : "") + "</div>";
+        (a.link && a.link !== "#" ? '<a href="' + esc(safeUrl(a.link)) + '">' + esc(a.link_text || "Learn more") + " →</a>" : "") + "</div>";
     }).join("");
   }
 
@@ -101,9 +101,17 @@
   var week = $("week");
   if (week) {
     var html = "";
+    /* Outlook calendar events plus any dated point opportunities from the CMS (no duplicates) */
+    function norm(s) { return String(s || "").toLowerCase().replace(/^(sample:\s*)?points opp:?\s*/, "").replace(/[^a-z0-9]/g, ""); }
+    var weekItems = (data.events || []).slice();
+    (data.points || []).forEach(function (p) {
+      if (!parseDate(p.date)) return;
+      var dup = weekItems.some(function (e) { return e.date === p.date && norm(e.name) === norm(p.name); });
+      if (!dup) weekItems.push({ date: p.date, time: p.time, name: p.name, where: p.where && p.where.length < 60 ? p.where : "", points: true });
+    });
     for (var i = 0; i < 7; i++) {
       var d = addDays(monday, i);
-      var evs = (data.events || []).filter(function (e) { return sameDay(parseDate(e.date), d); }).sort(byDateTime);
+      var evs = weekItems.filter(function (e) { return sameDay(parseDate(e.date), d); }).sort(byDateTime);
       var cls = "mre-day" + (sameDay(d, today) ? " mre-day--today" : d < today ? " mre-day--past" : "");
       html += '<div class="' + cls + '"><div class="mre-day__hd"><b>' + DAYS[d.getDay()] + "</b><span>" + d.getDate() + "</span>" +
         (sameDay(d, today) ? '<span class="mre-day__today">Today</span>' : "") + "</div>" +
@@ -131,46 +139,55 @@
     }
   }
 
-  /* Point opportunities: any-time first, then upcoming */
-  var points = (data.points || []).filter(function (p) { var d = parseDate(p.date); return !d || d >= today; }).sort(byDateTime);
-  expandable($("points-list"), $("points-more"), points.map(function (p) {
-    var d = parseDate(p.date), pts = +p.points || 0;
-    return '<div class="mre-row' + (d ? "" : " mre-row--pinned") + '">' +
-      (d ? dateBlock(d) : '<div class="mre-date mre-date--pin"><b>ANY</b><span>TIME</span></div>') +
-      '<div class="mre-row__main"><div class="mre-title">' + esc(p.name) + '</div><div class="mre-meta">' +
-      esc([p.time, p.where].filter(Boolean).join(" · ")) + "</div></div>" +
+  /* Point opportunities: any-time items from the CMS first, then upcoming calendar events that mention points */
+  var anytime = (data.points || []).filter(function (p) { return !parseDate(p.date); });
+  var fromCal = (data.events || []).filter(function (e) { var d = parseDate(e.date); return e.points && d && d >= today; }).sort(byDateTime);
+  var seen = {};
+  fromCal = fromCal.filter(function (e) { var k = e.name; if (seen[k]) return false; seen[k] = 1; return true; });
+  var st = data.settings || {}, sheet = st.points_sheet && st.points_sheet !== "#" ? st.points_sheet : "";
+  var pointRows = anytime.map(function (p) {
+    var pts = +p.points || 0;
+    return '<div class="mre-row mre-row--pinned"><div class="mre-date mre-date--pin"><b>ANY</b><span>TIME</span></div>' +
+      '<div class="mre-row__main"><div class="mre-title">' + esc(p.name) + '</div><div class="mre-meta">' + esc(p.where) + "</div></div>" +
       (pts ? '<span class="mre-tag">' + pts + (pts === 1 ? " pt" : " pts") + "</span>" : "") +
-      (p.link ? '<a class="mre-btn" href="' + esc(safeUrl(p.link)) + '">' + esc(p.button || "Sign up") + "</a>" : "") + "</div>";
-  }), 5, "No point opportunities posted right now. Check back soon.", "");
+      (p.link && p.link !== "#" ? '<a class="mre-btn" href="' + esc(safeUrl(p.link)) + '">' + esc(p.button || "Sign up") + "</a>" : "") + "</div>";
+  }).concat(fromCal.map(function (e) {
+    var link = e.link || sheet;
+    return '<div class="mre-row">' + dateBlock(parseDate(e.date)) +
+      '<div class="mre-row__main"><div class="mre-title">' + esc(e.name) + '</div><div class="mre-meta">' +
+      esc([e.time, e.where].filter(Boolean).join(" · ")) + "</div>" + (e.note ? '<div class="mre-meta">' + esc(e.note) + "</div>" : "") + "</div>" +
+      (link ? '<a class="mre-btn" href="' + esc(safeUrl(link)) + '">Sign up</a>' : "") + "</div>";
+  }));
+  expandable($("points-list"), $("points-more"), pointRows, 5, "No point opportunities posted right now. Check back soon.", "");
 
-  /* Jobs: active, not past the deadline, soonest deadline first, rolling last */
+  /* Jobs: open and not past "show until", newest posting first */
   var jobs = (data.jobs || []).filter(function (j) {
-    var d = parseDate(j.deadline); return j.active !== false && (!d || d >= today);
+    var u = parseDate(j.show_until); return j.status !== "Closed" && j.active !== false && (!u || u >= today);
   }).sort(function (a, b) {
-    var da = parseDate(a.deadline), db = parseDate(b.deadline);
-    return (da ? da.getTime() : Infinity) - (db ? db.getTime() : Infinity);
+    var pa = parseDate(a.posted), pb = parseDate(b.posted);
+    return (pb ? pb.getTime() : 0) - (pa ? pa.getTime() : 0);
   });
   expandable($("jobs-list"), $("jobs-more"), jobs.map(function (j) {
-    var d = parseDate(j.deadline);
     return '<div class="mre-row"><div class="mre-row__main"><div class="mre-title">' + esc(j.title) + '</div><div class="mre-meta">' +
-      esc([j.company, j.location, j.id].filter(Boolean).join(" · ")) + "</div></div>" +
+      esc([j.company, j.location].filter(Boolean).join(" · ")) + "</div>" + (j.description ? '<div class="mre-meta">' + esc(j.description) + "</div>" : "") + "</div>" +
       (j.type ? '<span class="mre-tag">' + esc(j.type) + "</span>" : "") +
-      '<span class="mre-due">' + (d ? "Due " + MONTHS[d.getMonth()] + " " + d.getDate() : "Rolling") + "</span>" +
-      (j.link ? '<a class="mre-btn" href="' + esc(safeUrl(j.link)) + '" target="_blank" rel="noopener">Apply</a>' : "") + "</div>";
+      (j.link && j.link !== "#" ? '<a class="mre-btn" href="' + esc(safeUrl(j.link)) + '" target="_blank" rel="noopener">Apply</a>' : "") + "</div>";
   }), 5, "No open postings right now. Check Mays Connect.", "");
 
-  /* Speaker Series: the next Friday is highlighted, past ones fade */
+  /* Speaker Series: comes from the Outlook calendar (any event with "Speaker" in the title).
+     Lunch groups and liaisons live in the sign-up sheet, not on the site. */
   var spk = $("speakers");
   if (spk) {
-    var all = (data.speakers || []).slice().sort(byDateTime);
-    var next = all.filter(function (s) { var d = parseDate(s.date); return d && d >= today; })[0];
+    var st2 = data.settings || {}, lunch = st2.lunch_signup && st2.lunch_signup !== "#" ? st2.lunch_signup : "";
+    var all = (data.events || []).filter(function (e) { return e.speaker && parseDate(e.date); }).sort(byDateTime);
+    var next = all.filter(function (s) { return parseDate(s.date) >= today; })[0];
     spk.innerHTML = all.map(function (s) {
-      var d = parseDate(s.date); if (!d) return "";
-      var who = s.speaker ? s.speaker + (s.company ? " · " + s.company : "") : "Speaker to be announced";
+      var d = parseDate(s.date);
+      var who = String(s.name || "").replace(/^\s*(MRE\s+)?speaker\s+series\s*[:\-–]?\s*/i, "") || "Speaker to be announced";
       return '<div class="mre-row' + (s === next ? " mre-row--now" : "") + '"' + (d < today ? ' style="opacity:.55"' : "") + ">" + dateBlock(d) +
-        '<div class="mre-row__main"><div class="mre-title">' + esc(who) + "</div>" + (s.focus ? '<div class="mre-meta">' + esc(s.focus) + "</div>" : "") +
-        '<div class="mre-lunch"><b>Lunch</b>' + esc(s.lunch || "Open spots. Sign up on the sheet.") + "</div></div>" +
-        '<div class="mre-liaisons"><span class="mre-label">Liaisons</span>' + esc(s.liaisons || "Open") + "</div></div>";
+        '<div class="mre-row__main"><div class="mre-title">' + esc(who) + '</div><div class="mre-meta">' +
+        esc([s.time, s.where].filter(Boolean).join(" · ")) + "</div>" + (s.note ? '<div class="mre-meta">' + esc(s.note) + "</div>" : "") + "</div>" +
+        (s === next && lunch ? '<a class="mre-btn" href="' + esc(safeUrl(lunch)) + '">Lunch + Liaisons</a>' : "") + "</div>";
     }).join("") || '<div class="mre-empty">The schedule is coming soon.</div>';
   }
 
@@ -183,14 +200,14 @@
       return row(x, d).replace('<div class="mre-row"', '<div class="mre-row"' + (d < today ? ' style="opacity:.55"' : ""));
     }).join("") || '<div class="mre-empty">Dates are coming soon.</div>';
   }
-  datedList($("sessions"), data.sessions, function (x, d) {
-    return '<div class="mre-row">' + dateBlock(d) + '<div class="mre-row__main"><div class="mre-title">' + esc(x.title) + '</div><div class="mre-meta">' +
-      esc(x.note) + "</div></div>" + (x.kind ? '<span class="mre-tag">' + esc(x.kind) + "</span>" : "") + "</div>";
-  });
-  datedList($("club-events"), data.club_events, function (x, d) {
+  /* Class sessions and RE Club events both come from the Outlook calendar, sorted by keyword in the title */
+  var evs = data.events || [];
+  function calRow(x, d) {
     return '<div class="mre-row">' + dateBlock(d) + '<div class="mre-row__main"><div class="mre-title">' + esc(x.name) + '</div><div class="mre-meta">' +
       esc([x.time, x.where].filter(Boolean).join(" · ")) + "</div></div>" + (x.points ? '<span class="mre-tag">Points</span>' : "") + "</div>";
-  });
+  }
+  datedList($("sessions"), evs.filter(function (e) { return /argus|career|class|workshop/i.test(e.name) && !e.speaker; }), calRow);
+  datedList($("club-events"), evs.filter(function (e) { return /aggie\s*re\b|re club|real estate club|aggie real estate/i.test(e.name); }), calRow);
 
   /* Copy the calendar link */
   var copy = $("copy-ics");

@@ -48,15 +48,12 @@
 </footer>
 
 <script id="mre-data" type="application/json">
-{"settings":{"semester_name":{{ site.data.settings.semester_name | jsonify }},"semester_start":{{ site.data.settings.semester_start | jsonify }},"breaks":{{ site.data.settings.breaks | jsonify }}},
+{"settings":{"semester_name":{{ site.data.settings.semester_name | jsonify }},"semester_start":{{ site.data.settings.semester_start | jsonify }},"breaks":{{ site.data.settings.breaks | jsonify }},"points_sheet":{{ site.data.settings.points_sheet | jsonify }},"lunch_signup":{{ site.data.settings.lunch_signup | jsonify }}},
 "announcements":{{ site.data.announcements | jsonify }},
 "birthdays":{{ site.data.birthdays | jsonify }},
 "events":{{ site.data.events | jsonify }},
 "points":{{ site.data.points | jsonify }},
-"jobs":{{ site.data.jobs | jsonify }},
-"speakers":{{ site.data.speakers | jsonify }},
-"sessions":{{ site.data.sessions | jsonify }},
-"club_events":{{ site.data.club_events | jsonify }}}
+"jobs":{{ site.data.jobs | jsonify }}}
 </script>
 <script src="{{ '/assets/js/site.js' | relative_url }}"></script>
 </body>

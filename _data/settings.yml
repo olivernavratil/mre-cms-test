@@ -8,17 +8,18 @@ breaks:
 hero_image: "/assets/img/hero.jpg"
 
 # Calendar
-calendar_url: "#"            # Outlook "HTML" link (opens the calendar in a browser)
-calendar_ics: ""             # Outlook "ICS" link (what students subscribe to)
+calendar_url: "https://outlook.office365.com/owa/calendar/ecdb4863afd64bc1bdea2b5e14d0bef2@mays.tamu.edu/57abfde404d541e1a8b77611d673d2969567909473477682875/calendar.html"   # Outlook "HTML" link (opens the calendar in a browser)
+calendar_ics: "https://outlook.office365.com/owa/calendar/ecdb4863afd64bc1bdea2b5e14d0bef2@mays.tamu.edu/57abfde404d541e1a8b77611d673d2969567909473477682875/calendar.ics"   # Outlook "ICS" link (what students subscribe to)
 
 # Forms and sign-ups
 points_form: "#"
-job_report_form: "#"         # Use the Forms "Collect responses" link, not the edit link
-lunch_signup: "#"
+points_sheet: "https://tamucs.sharepoint.com/:x:/t/Team-MasterofRealEstateProgram2/cQoVNJ7ssy8jSa15CQ4DLJcuEgUDeGpPKwcOUFIzcHLHDji9hQ"   # FINC 671 Point Opportunities sign-up sheet
+job_report_form: "https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=44HzaNpGuUe6V28yK48Nob7EjGuer3FEmpTGIZqZRBhUM0IwNjExV0VJWU9ZNFZPS1BBVUZEODdOWiQlQCN0PWcu"
+lunch_signup: "https://tamucs.sharepoint.com/:x:/t/Team-MasterofRealEstateProgram2/cQoLXwZvHYCxQZst041OAq6iEgUDGkr8faNPm0SO1YTBVOz6AA"   # Spring 27 Speaker Series Lunch and Liaisons
 club_join: "https://forms.office.com/r/sc3PAYPKzh"
 club_site: "https://mays.tamu.edu/graduate/masters/ms-programs/real-estate/aggie-real-estate-club/"
-photos_url: "#"
-photos_upload: "#"
+photos_url: ""
+photos_upload: ""
 linkedin: "https://www.linkedin.com/company/texas-a-m-university-master-of-real-estate-program/posts/?feedView=all"
 
 # Pay benchmarks on Resources

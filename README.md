@@ -23,3 +23,16 @@ The student hub for the Texas A&M Master of Real Estate program. Built with Jeky
 - **Each week:** add calendar events, point opportunities and announcements as they come up.
 - **Jobs:** never delete a posting. Turn off "Show on site" instead, so the CSV keeps the history. Give each new posting the next ID.
 - **Hero photo:** upload a wide photo (about 2000px) in Site settings.
+
+
+## Where things live (source of truth)
+
+| Kind of info | Home | Site |
+|---|---|---|
+| Anything with a date (events, Speaker Series, points events, ARGUS, club events) | Outlook MRE calendar | Synced every 30 min by `.github/workflows/sync-calendar.yml` into `_data/events.yml` |
+| Who's signed up (points slots, lunch + liaisons) | Excel in Teams (02 Points, 03 Speaker Series) | Linked from Site settings |
+| Announcements, any-time points, jobs, birthdays, people, links, settings | Pages CMS | Built into the site |
+
+Calendar keywords: "point(s)" anywhere = points opportunity; "Speaker" in the title = Speaker Series; ARGUS/Career/Class/Workshop = Class Sessions; Aggie RE / RE Club = Club events.
+Don't edit `_data/events.yml` by hand; it is overwritten by the sync.
+Jobs download for reporting: `/jobs.csv` (linked on the Resources page).

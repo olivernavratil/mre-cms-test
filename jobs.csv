@@ -1,6 +1,6 @@
 ---
 layout: null
 ---
-id,title,company,location,type,deadline,posted,active,link
-{% for j in site.data.jobs %}"{{ j.id }}","{{ j.title | replace: '"', '""' }}","{{ j.company | replace: '"', '""' }}","{{ j.location | replace: '"', '""' }}","{{ j.type }}","{{ j.deadline }}","{{ j.posted }}","{{ j.active }}","{{ j.link }}"
+Job title,Company,Location,Type,Status,Date posted,Show on site until,Job posting URL,Notes
+{% for j in site.data.jobs %}"{{ j.title | replace: '"', '""' }}","{{ j.company | replace: '"', '""' }}","{{ j.location | replace: '"', '""' }}","{{ j.type }}","{% if j.status %}{{ j.status }}{% elsif j.active == false %}Closed{% else %}Open{% endif %}","{{ j.posted }}","{{ j.show_until }}","{{ j.link }}","{{ j.description | replace: '"', '""' }}"
 {% endfor %}
