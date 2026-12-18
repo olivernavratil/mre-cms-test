@@ -1,0 +1,173 @@
+# Pages CMS editing screens. Mrs. Linder edits these at app.pagescms.org
+media:
+  input: assets/img
+  output: /assets/img
+content:
+  - name: announcements
+    label: Announcements
+    type: file
+    path: _data/announcements.yml
+    list: true
+    fields:
+      - { name: label, label: "Small label (e.g. Due Feb 19, Now open)", type: string }
+      - { name: title, label: Title, type: string, required: true }
+      - { name: text, label: One sentence, type: string }
+      - { name: link, label: Link, type: string }
+      - { name: link_text, label: Link text, type: string, default: Details }
+      - { name: ends, label: "Stop showing after", type: date, required: true }
+  - name: events
+    label: Calendar events (This Week)
+    type: file
+    path: _data/events.yml
+    list: true
+    fields:
+      - { name: date, label: Date, type: date, required: true }
+      - { name: time, label: "Time (e.g. 9:30 AM or All day)", type: string }
+      - { name: name, label: Event, type: string, required: true }
+      - { name: where, label: Where, type: string }
+      - { name: points, label: Counts for points, type: boolean }
+  - name: points
+    label: Point opportunities
+    type: file
+    path: _data/points.yml
+    list: true
+    fields:
+      - { name: name, label: Opportunity, type: string, required: true }
+      - { name: date, label: "Date (leave blank for any time)", type: date }
+      - { name: time, label: Time, type: string }
+      - { name: where, label: Where or details, type: string }
+      - { name: points, label: Points, type: number }
+      - { name: link, label: Sign-up link, type: string }
+      - { name: button, label: Button text, type: string, default: Sign up }
+  - name: jobs
+    label: Jobs + Internships
+    type: file
+    path: _data/jobs.yml
+    list: true
+    fields:
+      - { name: id, label: "Posting ID (next number, e.g. J-032)", type: string, required: true }
+      - { name: title, label: Job title, type: string, required: true }
+      - { name: company, label: Company, type: string }
+      - { name: location, label: Location, type: string }
+      - name: type
+        label: Type
+        type: select
+        options: { values: [Full-time, Internship, Summer internship, Part-time, Other] }
+      - { name: deadline, label: "Apply by (blank = rolling)", type: date }
+      - { name: link, label: Apply link, type: string }
+      - { name: posted, label: Date posted, type: date }
+      - { name: active, label: "Show on site (turn off instead of deleting)", type: boolean, default: true }
+  - name: birthdays
+    label: Birthdays
+    type: file
+    path: _data/birthdays.yml
+    list: true
+    fields:
+      - { name: name, label: Name, type: string, required: true }
+      - { name: month, label: "Month (1-12)", type: number, required: true }
+      - { name: day, label: Day, type: number, required: true }
+  - name: speakers
+    label: Speaker Series
+    type: file
+    path: _data/speakers.yml
+    list: true
+    fields:
+      - { name: date, label: Friday, type: date, required: true }
+      - { name: speaker, label: Speaker, type: string }
+      - { name: company, label: Company, type: string }
+      - { name: focus, label: "Focus (e.g. Development)", type: string }
+      - { name: lunch, label: "Lunch group (names, comma separated)", type: text }
+      - { name: liaisons, label: Liaisons, type: string }
+  - name: sessions
+    label: Class sessions (ARGUS + career)
+    type: file
+    path: _data/sessions.yml
+    list: true
+    fields:
+      - { name: date, label: Date, type: date, required: true }
+      - { name: title, label: Session, type: string, required: true }
+      - { name: note, label: Note, type: string }
+      - name: kind
+        label: Tag
+        type: select
+        options: { values: [ARGUS, Career, Other] }
+  - name: club_events
+    label: Aggie RE Club events
+    type: file
+    path: _data/club_events.yml
+    list: true
+    fields:
+      - { name: date, label: Date, type: date, required: true }
+      - { name: time, label: Time, type: string }
+      - { name: name, label: Event, type: string, required: true }
+      - { name: where, label: Where, type: string }
+      - { name: points, label: Counts for points, type: boolean }
+  - name: people
+    label: People (Resources page)
+    type: file
+    path: _data/people.yml
+    list: true
+    fields:
+      - name: group
+        label: Shows under
+        type: select
+        options: { values: [Career, Advising, Staff, Leadership] }
+      - { name: name, label: Name, type: string, required: true }
+      - { name: role, label: Role, type: string }
+      - { name: org, label: "Office or department (optional)", type: string }
+      - { name: email, label: Email, type: string }
+      - { name: link, label: "Booking link (optional)", type: string }
+      - { name: link_text, label: Booking link text, type: string }
+      - { name: photo, label: "Headshot (optional, square)", type: image }
+  - name: links
+    label: Link lists
+    type: file
+    path: _data/links.yml
+    fields:
+      - name: job_boards
+        label: Job boards
+        type: object
+        list: true
+        fields: [ { name: label, label: Text, type: string }, { name: url, label: Link, type: string } ]
+      - name: academics
+        label: Academics links
+        type: object
+        list: true
+        fields: [ { name: label, label: Text, type: string }, { name: url, label: Link, type: string } ]
+      - name: liaison_kit
+        label: Liaison kit
+        type: object
+        list: true
+        fields: [ { name: label, label: Text, type: string }, { name: url, label: Link, type: string } ]
+      - name: good_to_know
+        label: Good to know
+        type: object
+        list: true
+        fields: [ { name: label, label: Text, type: string }, { name: url, label: Link, type: string } ]
+  - name: settings
+    label: Site settings
+    type: file
+    path: _data/settings.yml
+    fields:
+      - { name: semester_name, label: "Semester (e.g. Spring 2027)", type: string }
+      - { name: semester_start, label: Monday of week 1, type: date }
+      - name: breaks
+        label: Breaks
+        type: object
+        list: true
+        fields: [ { name: label, label: Name, type: string }, { name: start, label: Starts, type: date }, { name: end, label: Ends, type: date } ]
+      - { name: hero_image, label: "Hero photo (wide, about 2000px)", type: image }
+      - { name: calendar_url, label: Outlook calendar web link (HTML), type: string }
+      - { name: calendar_ics, label: Outlook calendar subscribe link (ICS), type: string }
+      - { name: points_form, label: Points form link, type: string }
+      - { name: job_report_form, label: Job/internship report form link, type: string }
+      - { name: lunch_signup, label: Lunch + liaison sign-up link, type: string }
+      - { name: club_join, label: Aggie RE Club join form, type: string }
+      - { name: club_site, label: Aggie RE Club website, type: string }
+      - { name: photos_url, label: Program photos folder, type: string }
+      - { name: photos_upload, label: Photo upload link, type: string }
+      - { name: linkedin, label: MRE LinkedIn, type: string }
+      - { name: pay_intern, label: Avg. internship pay, type: string }
+      - { name: pay_fulltime, label: Avg. full-time pay, type: string }
+      - { name: pay_updated, label: Pay numbers updated, type: string }
+      - { name: ga_hours, label: GA office hours, type: string }

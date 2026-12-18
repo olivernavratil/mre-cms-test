@@ -1,0 +1,3 @@
+# Name and birthday. The home page shows anyone with a birthday this week.
+- { name: "SAMPLE Student", month: 1, day: 20 }
+- { name: "SAMPLE Student", month: 1, day: 23 }

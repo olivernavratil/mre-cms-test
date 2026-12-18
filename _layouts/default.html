@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{% if page.title %}{{ page.title }} · {% endif %}{{ site.title }}</title>
+<meta name="description" content="{{ site.description }}">
+<link rel="icon" href="{{ '/assets/img/tamu-logo.svg' | relative_url }}">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600&family=Work+Sans:ital,wght@0,500;0,600;0,700;1,500;1,700&family=Open+Sans:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+<link rel="stylesheet" href="{{ '/assets/css/site.css' | relative_url }}">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<div class="mre-topbar"><div class="wrap"><a class="mre-topbar__tamu" href="https://www.tamu.edu">↖ TEXAS A&amp;M UNIVERSITY</a><span class="mre-topbar__mays">Mays Business School</span></div></div>
+
+<header class="mre-header"><div class="wrap">
+<a class="mre-brand" href="{{ '/' | relative_url }}"><img src="{{ '/assets/img/tamu-logo.svg' | relative_url }}" alt="Texas A&amp;M"><div><small>Texas A&amp;M University</small><strong>Master of Real Estate</strong></div></a>
+<button class="mre-menu" type="button" aria-expanded="false" aria-controls="nav"><i class="fa-solid fa-bars" aria-hidden="true"></i> Menu</button>
+<nav class="mre-nav" id="nav" aria-label="Main">
+<a href="{{ '/#points' | relative_url }}">Points</a>
+<a href="{{ '/#jobs' | relative_url }}">Jobs</a>
+<a href="{{ '/finc-671.html' | relative_url }}"{% if page.nav == 'finc' %} aria-current="page"{% endif %}>FINC 671</a>
+<a href="{{ '/re-club.html' | relative_url }}"{% if page.nav == 'club' %} aria-current="page"{% endif %}>RE Club</a>
+<a href="{{ '/resources.html' | relative_url }}"{% if page.nav == 'resources' %} aria-current="page"{% endif %}>Resources</a>
+</nav>
+</div></header>
+
+<div class="mre-hero{% if page.home %} mre-hero--home{% endif %}" style="background-image:url('{{ site.data.settings.hero_image | relative_url }}')"><div class="wrap">
+<h1>{{ page.hero_title }}</h1>
+<p{% if page.home %} id="week-label"{% endif %}>{{ page.hero_sub }}</p>
+</div></div>
+
+<main id="main" class="mre-main"><div class="wrap">
+{{ content }}
+</div></main>
+
+<footer>
+<div class="mre-foot"><div class="wrap">
+<div class="mre-foot__brand"><img src="{{ '/assets/img/mays-lockup.svg' | relative_url }}" alt="Texas A&amp;M University, Mays Business School"></div>
+<div class="mre-foot__addr"><h4>Address</h4><p>Mays Business School<br>Wehner Building<br>Texas A&amp;M University<br>4113 TAMU | 210 Olsen Blvd.<br>College Station, Texas 77843-4113</p></div>
+<div><h4>Follow MRE</h4><a class="mre-foot__li" href="{{ site.data.settings.linkedin }}"><i class="fa-brands fa-linkedin" aria-hidden="true"></i><span>MRE on LinkedIn</span></a></div>
+</div></div>
+<div class="mre-policy"><div class="wrap"><span>© {{ site.time | date: '%Y' }} Texas A&amp;M University</span><span><a href="https://www.tamu.edu/statements/index.html">Site Policies</a><a href="https://itaccessibility.tamu.edu">IT Accessibility</a></span></div></div>
+</footer>
+
+<script id="mre-data" type="application/json">
+{"settings":{"semester_name":{{ site.data.settings.semester_name | jsonify }},"semester_start":{{ site.data.settings.semester_start | jsonify }},"breaks":{{ site.data.settings.breaks | jsonify }}},
+"announcements":{{ site.data.announcements | jsonify }},
+"birthdays":{{ site.data.birthdays | jsonify }},
+"events":{{ site.data.events | jsonify }},
+"points":{{ site.data.points | jsonify }},
+"jobs":{{ site.data.jobs | jsonify }},
+"speakers":{{ site.data.speakers | jsonify }},
+"sessions":{{ site.data.sessions | jsonify }},
+"club_events":{{ site.data.club_events | jsonify }}}
+</script>
+<script src="{{ '/assets/js/site.js' | relative_url }}"></script>
+</body>
+</html>

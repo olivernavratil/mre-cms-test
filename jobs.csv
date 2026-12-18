@@ -1,0 +1,6 @@
+---
+layout: null
+---
+id,title,company,location,type,deadline,posted,active,link
+{% for j in site.data.jobs %}"{{ j.id }}","{{ j.title | replace: '"', '""' }}","{{ j.company | replace: '"', '""' }}","{{ j.location | replace: '"', '""' }}","{{ j.type }}","{{ j.deadline }}","{{ j.posted }}","{{ j.active }}","{{ j.link }}"
+{% endfor %}

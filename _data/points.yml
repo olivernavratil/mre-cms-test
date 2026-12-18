@@ -1,0 +1,8 @@
+# Point opportunities. Leave the date blank for something students can do any time.
+# Past ones hide on their own.
+- { name: "Table for the program", date: , time: "", where: "Sign up, pick up the kit from Mrs. Linder, then log your points", points: 5, link: "#", button: "Sign up" }
+- { name: "SAMPLE: Admissions open house volunteer", date: 2027-01-23, time: "9:00 AM", where: "Wehner atrium", points: 10, link: "#", button: "Sign up" }
+- { name: "SAMPLE: Mays career fair", date: 2027-01-28, time: "11:00 AM", where: "Rudder Exhibit Hall", points: 5, link: "#", button: "Sign up" }
+- { name: "SAMPLE: Aggie RE Club speaker night", date: 2027-02-02, time: "6:30 PM", where: "WCBA 190", points: 5, link: "#", button: "Sign up" }
+- { name: "SAMPLE: ULI Houston breakfast", date: 2027-02-05, time: "7:30 AM", where: "Houston", points: 5, link: "#", button: "Sign up" }
+- { name: "SAMPLE: Company happy hour", date: 2027-02-11, time: "7:00 PM", where: "College Station", points: 3, link: "#", button: "Sign up" }

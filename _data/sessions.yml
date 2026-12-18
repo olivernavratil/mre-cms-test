@@ -1,0 +1,5 @@
+# Monday class sessions: ARGUS and career sessions. 12:40–3:50 PM, ILCB 112.
+- { date: 2027-01-25, title: "SAMPLE: ARGUS session 1", note: "Required for 2nd and 3rd semesters", kind: "ARGUS" }
+- { date: 2027-02-01, title: "SAMPLE: Career sessions: Development + Brokerage", note: "Attend the one for your committee", kind: "Career" }
+- { date: 2027-02-08, title: "SAMPLE: ARGUS session 2", note: "Required for 2nd and 3rd semesters", kind: "ARGUS" }
+- { date: 2027-02-15, title: "SAMPLE: Career sessions: Finance + Valuation", note: "Attend the one for your committee", kind: "Career" }

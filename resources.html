@@ -1,0 +1,66 @@
+---
+layout: default
+title: Resources
+nav: resources
+hero_title: Resources
+hero_sub: Career help, advising, and people to know
+---
+<div class="mre-grid2" id="career">
+<section class="mre-card" aria-labelledby="ch-h">
+<div class="mre-card__hd"><h2 id="ch-h">Career Help</h2></div>
+<div class="mre-cc-grid mre-cc-grid--1">{% for p in site.data.people %}{% if p.group == "Career" %}{% include contact-card.html person=p %}{% endif %}{% endfor %}</div>
+<div class="mre-card__body" style="padding-bottom:12px"><p class="mre-meta">Book through the Appointments tab in Mays Connect:</p></div>
+<div class="mre-chips"><span class="mre-chip">Resume review</span><span class="mre-chip">Mock interview · 1 pt</span><span class="mre-chip">Job search strategy</span><span class="mre-chip">Comp negotiation</span><span class="mre-chip">Career prep</span></div>
+<div class="mre-actions" style="padding:0 30px 28px"><a class="mre-btn" href="https://business-mays-tamu.12twenty.com/">Open Mays Connect</a></div>
+</section>
+<section class="mre-card" aria-labelledby="offer-h">
+<div class="mre-card__hd"><h2 id="offer-h">Got an Offer?</h2></div>
+<div class="mre-card__body"><p>Accepted an internship or full-time role? Report it so the program can track placement. If you found it through an MRE posting, include its ID (like J-031).</p>
+<div class="mre-actions"><a class="mre-btn" href="{{ site.data.settings.job_report_form }}">Report a job or internship</a></div></div>
+<div class="mre-stats"><div class="mre-stat"><small>Avg. internship pay</small><strong>{{ site.data.settings.pay_intern }}</strong></div><div class="mre-stat"><small>Avg. full-time pay</small><strong>{{ site.data.settings.pay_fulltime }}</strong></div></div>
+<p class="mre-asof">Use these when an offer comes in low. Updated {{ site.data.settings.pay_updated }}.</p>
+</section>
+</div>
+
+<section class="mre-card" aria-labelledby="jb-h">
+<div class="mre-card__hd"><h2 id="jb-h">Job Boards</h2></div>
+<div class="mre-chips">{% for l in site.data.links.job_boards %}<a class="mre-chip" href="{{ l.url }}" target="_blank" rel="noopener">{{ l.label }}</a>{% endfor %}</div>
+</section>
+
+<div class="mre-grid2" id="degree">
+<section class="mre-card" aria-labelledby="aa-h">
+<div class="mre-card__hd"><h2 id="aa-h">Academics + Advising</h2></div>
+<div class="mre-cc-grid mre-cc-grid--1">{% for p in site.data.people %}{% if p.group == "Advising" %}{% include contact-card.html person=p %}{% endif %}{% endfor %}</div>
+<div class="mre-chips">{% for l in site.data.links.academics %}<a class="mre-chip" href="{{ l.url }}">{{ l.label }}</a>{% endfor %}</div>
+</section>
+<section class="mre-card" aria-labelledby="gr-h">
+<div class="mre-card__hd"><h2 id="gr-h">Graduating?</h2></div>
+<ol class="mre-steps">
+<li>Check your registration<small>Compare it with the standard curriculum for your cohort</small></li>
+<li>Submit your degree plan<small>No Thesis, No Final Exam · exactly 36 hours · list each FINC 671 separately · Chair: John Peterson</small></li>
+<li>Audit twice, then submit<small>Wait for approval</small></li>
+<li>Apply for graduation<small>Opens after your plan is approved</small></li>
+</ol>
+</section>
+</div>
+
+<section class="mre-card" id="leadership" aria-labelledby="sl-h">
+<div class="mre-card__hd"><h2 id="sl-h">Student Leadership</h2></div>
+<div class="mre-cc-grid">{% for p in site.data.people %}{% if p.group == "Leadership" %}{% include contact-card.html person=p mini=true %}{% endif %}{% endfor %}</div>
+</section>
+
+<div class="mre-grid2">
+<section class="mre-card" aria-labelledby="ps-h">
+<div class="mre-card__hd"><h2 id="ps-h">Program Staff</h2></div>
+<div class="mre-cc-grid mre-cc-grid--1">{% for p in site.data.people %}{% if p.group == "Staff" %}{% include contact-card.html person=p mini=true %}{% endif %}{% endfor %}</div>
+<div class="mre-row mre-row--pinned"><span class="mre-label">GA hours</span><div class="mre-row__main">{{ site.data.settings.ga_hours }}</div></div>
+</section>
+<section class="mre-card" aria-labelledby="gk-h">
+<div class="mre-card__hd"><h2 id="gk-h">Good to Know</h2></div>
+<div class="mre-links">
+{% for l in site.data.links.good_to_know %}<a href="{{ l.url }}" target="_blank" rel="noopener">{{ l.label }} <span>→</span></a>
+{% endfor %}<a href="{{ site.data.settings.photos_url }}">Program photos <span>→</span></a>
+<a href="{{ site.data.settings.photos_upload }}">Upload your photos <span>→</span></a>
+</div>
+</section>
+</div>

@@ -1,0 +1,6 @@
+# Everything on the program calendar. The home page shows this week (Mon–Sun).
+- { date: 2027-01-18, time: "All day", name: "MLK Day", where: "No classes" }
+- { date: 2027-01-20, time: "11:40 AM", name: "SAMPLE: Internship presentations", where: "WRB 308 · Business professional" }
+- { date: 2027-01-22, time: "9:30 AM", name: "SAMPLE: All-program meeting", where: "ILCB 112", points: true }
+- { date: 2027-01-25, time: "12:40 PM", name: "SAMPLE: ARGUS session 1", where: "ILCB 112 · Smart casual" }
+- { date: 2027-01-29, time: "9:30 AM", name: "Speaker Series", where: "ILCB 112 · Professional", points: true }

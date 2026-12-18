@@ -1,0 +1,30 @@
+# Site settings. Edit in Pages CMS under "Site settings".
+semester_name: "Spring 2027"
+# The Monday of week 1. The home page counts weeks from here.
+semester_start: 2027-01-11
+# Weeks that show a name instead of a number (spring break and so on)
+breaks:
+  - { label: "Spring Break", start: 2027-03-15, end: 2027-03-21 }
+hero_image: "/assets/img/hero.jpg"
+
+# Calendar
+calendar_url: "#"            # Outlook "HTML" link (opens the calendar in a browser)
+calendar_ics: ""             # Outlook "ICS" link (what students subscribe to)
+
+# Forms and sign-ups
+points_form: "#"
+job_report_form: "#"         # Use the Forms "Collect responses" link, not the edit link
+lunch_signup: "#"
+club_join: "https://forms.office.com/r/sc3PAYPKzh"
+club_site: "https://mays.tamu.edu/graduate/masters/ms-programs/real-estate/aggie-real-estate-club/"
+photos_url: "#"
+photos_upload: "#"
+linkedin: "https://www.linkedin.com/company/texas-a-m-university-master-of-real-estate-program/posts/?feedView=all"
+
+# Pay benchmarks on Resources
+pay_intern: "$28/hr"
+pay_fulltime: "$85,700"
+pay_updated: "Fall 2026"
+
+# GA office hours on Resources
+ga_hours: "Mon 1–3 PM · Wed 10 AM–12 PM · Wehner, 2nd floor"

@@ -1,0 +1,10 @@
+# People on the Resources page. Group decides where they show.
+# Photo is optional: upload a square headshot. Without one, the card shows initials.
+- { group: "Career", name: "Cesar Rivera", role: "Assistant Program Director", org: "Career Management Center • Mays", email: "carivera@mays.tamu.edu", link: "", link_text: "", photo: "" }
+- { group: "Advising", name: "Landrie Jordan", role: "Graduate Advisor", org: "Wehner 354 • Mays", email: "ljordan@mays.tamu.edu", link: "https://calendly.com/ljordan-mays", link_text: "Book a time", photo: "" }
+- { group: "Staff", name: "Jo Ellen Linder", role: "Program Director", org: "", email: "", link: "", link_text: "", photo: "" }
+- { group: "Staff", name: "Oliver Navratil", role: "Graduate Assistant", org: "", email: "", link: "", link_text: "", photo: "" }
+- { group: "Staff", name: "Gabe Hird", role: "Graduate Assistant", org: "", email: "", link: "", link_text: "", photo: "" }
+- { group: "Leadership", name: "SAMPLE Student", role: "President", org: "", email: "", link: "", link_text: "", photo: "" }
+- { group: "Leadership", name: "SAMPLE Student", role: "Vice President", org: "", email: "", link: "", link_text: "", photo: "" }
+- { group: "Leadership", name: "SAMPLE Student", role: "Events Chair", org: "", email: "", link: "", link_text: "", photo: "" }

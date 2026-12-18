@@ -1,0 +1,19 @@
+# Up to 3 show on the home page, soonest end date first. Each disappears after its end date.
+- label: "Due Feb 19"
+  title: "SAMPLE: Apply for graduation"
+  text: "Your degree plan has to be approved first."
+  link: "https://registrar.tamu.edu/graduation"
+  link_text: "Details"
+  ends: 2027-02-19
+- label: "Order by Jan 29"
+  title: "SAMPLE: MRE business cards"
+  text: "Get them before the Mays career fair."
+  link: "#"
+  link_text: "Order"
+  ends: 2027-01-29
+- label: "Now open"
+  title: "SAMPLE: 671 points form"
+  text: "Log every event you attend within a week."
+  link: "#"
+  link_text: "Log points"
+  ends: 2027-04-24

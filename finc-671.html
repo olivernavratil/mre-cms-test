@@ -1,0 +1,58 @@
+---
+layout: default
+title: FINC 671
+nav: finc
+hero_title: FINC 671
+hero_sub: Speaker Series, ARGUS, career sessions, and points
+---
+<section class="mre-card" aria-labelledby="ss-h">
+<div class="mre-card__hd"><h2 id="ss-h">Speaker Series</h2><a class="mre-link" href="{{ site.data.settings.lunch_signup }}">Lunch + Liaison Sign-up →</a></div>
+<div class="mre-facts"><div><strong>Fridays</strong> 9:30–11:00 AM</div><div><strong>ILCB 112</strong> · Professional dress</div><div><strong>Lunch</strong> after at The University Club · 1st and 2nd semester students</div></div>
+<div id="speakers"></div>
+</section>
+
+<div class="mre-grid2">
+<section class="mre-card" aria-labelledby="duty-h">
+<div class="mre-card__hd"><h2 id="duty-h">Liaison Duties</h2></div>
+<div class="mre-row"><span class="mre-label" style="width:110px">1 week out</span><div class="mre-row__main">Email the speaker with parking, timing, and the packet</div></div>
+<div class="mre-row"><span class="mre-label" style="width:110px">Day of</span><div class="mre-row__main">Meet the speaker at the garage and walk them in</div></div>
+<div class="mre-row"><span class="mre-label" style="width:110px">Event</span><div class="mre-row__main">Load slides, introduce the speaker, run Q&amp;A</div></div>
+<div class="mre-row"><span class="mre-label" style="width:110px">Lunch</span><div class="mre-row__main">Walk the speaker to The University Club</div></div>
+<div class="mre-row"><span class="mre-label" style="width:110px">After</span><div class="mre-row__main">Send a thank-you within 48 hours</div></div>
+</section>
+<section class="mre-card" aria-labelledby="kit-h">
+<div class="mre-card__hd"><h2 id="kit-h">Liaison Kit</h2></div>
+<div class="mre-links">
+{% for l in site.data.links.liaison_kit %}<a href="{{ l.url }}">{{ l.label }} <span>→</span></a>
+{% endfor %}<a href="{{ site.data.settings.lunch_signup }}">Lunch + liaison sign-up <span>→</span></a>
+</div>
+</section>
+</div>
+
+<section class="mre-card" aria-labelledby="cs-h">
+<div class="mre-card__hd"><h2 id="cs-h">Class Sessions</h2></div>
+<div class="mre-facts"><div><strong>Mondays</strong> 12:40–3:50 PM</div><div><strong>ILCB 112</strong> · Smart casual</div></div>
+<div id="sessions"></div>
+</section>
+
+<div class="mre-grid2">
+<section class="mre-card" id="how-points" aria-labelledby="hp-h">
+<div class="mre-card__hd"><h2 id="hp-h">How Points Work</h2></div>
+<ol class="mre-steps">
+<li>Find an opportunity<small>On the home page, or table any time</small></li>
+<li>Sign up and attend<small>Mock interviews with the CMC count for 1 point</small></li>
+<li>Log it with the points form<small>Within a week of the event</small></li>
+<li>Check the deadline<small>Points are due before finals</small></li>
+</ol>
+<div class="mre-actions" style="padding:0 30px 28px"><a class="mre-btn" href="{{ site.data.settings.points_form }}">Log points</a><a class="mre-btn mre-btn--outline" href="{{ '/#points' | relative_url }}">See opportunities</a></div>
+</section>
+<section class="mre-card" id="calsetup" aria-labelledby="cal-h">
+<div class="mre-card__hd"><h2 id="cal-h">Add the MRE Calendar</h2></div>
+<ol class="mre-steps">
+<li>Copy the calendar link<small><button class="mre-link" type="button" id="copy-ics" data-ics="{{ site.data.settings.calendar_ics }}"><i class="fa-regular fa-copy" aria-hidden="true"></i> Copy link</button></small></li>
+<li>Google Calendar (your tamu.edu account)<small>Other calendars, then + and From URL. Paste the link.</small></li>
+<li>Outlook<small>Add calendar, then Subscribe from web. Paste the link.</small></li>
+<li>Done<small>Changes sync on their own, usually within a few hours</small></li>
+</ol>
+</section>
+</div>

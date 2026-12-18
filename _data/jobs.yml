@@ -1,0 +1,7 @@
+# Jobs and internships. Never delete a posting: set "Show on site" off instead, so reporting keeps the history.
+# Each posting gets the next ID (J-001, J-002 ...). Students name the ID when they report a hire.
+- { id: "J-031", title: "SAMPLE: Summer development intern", company: "Sample Homes", location: "Houston", type: "Internship", deadline: 2027-01-31, link: "#", posted: 2027-01-08, active: true }
+- { id: "J-030", title: "SAMPLE: Acquisitions analyst", company: "Sample Capital", location: "Dallas", type: "Full-time", deadline: 2027-02-15, link: "#", posted: 2027-01-06, active: true }
+- { id: "J-028", title: "SAMPLE: Asset management associate", company: "Sample REIT", location: "Austin", type: "Full-time", deadline: 2027-02-20, link: "#", posted: 2027-01-05, active: true }
+- { id: "J-027", title: "SAMPLE: Capital markets intern", company: "Sample Partners", location: "Remote", type: "Internship", deadline: 2027-02-27, link: "#", posted: 2027-01-04, active: true }
+- { id: "J-025", title: "SAMPLE: Development analyst", company: "Sample Group", location: "Fort Worth", type: "Full-time", deadline: , link: "#", posted: 2026-12-15, active: true }

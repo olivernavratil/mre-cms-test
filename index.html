@@ -1,0 +1,30 @@
+---
+layout: default
+home: true
+hero_title: Master of Real Estate
+hero_sub: What's on this week, how to earn points, and where to apply.
+---
+<div class="mre-bday" id="bday" hidden></div>
+<div class="mre-ann" id="ann"></div>
+
+<section class="mre-card" aria-labelledby="week-h">
+<div class="mre-card__hd"><h2 id="week-h">This Week</h2><a class="mre-link" href="{{ site.data.settings.calendar_url }}" target="_blank" rel="noopener">Full Calendar ↗</a></div>
+<div class="mre-week" id="week"></div>
+</section>
+
+<nav class="mre-quick" aria-label="Quick links">
+<a class="mre-ql" href="{{ site.data.settings.points_form }}"><i class="fa-solid fa-star" aria-hidden="true"></i><span>Log Points</span>→</a>
+<a class="mre-ql" href="{{ site.data.settings.job_report_form }}"><i class="fa-solid fa-briefcase" aria-hidden="true"></i><span>Report a Job or Internship</span>→</a>
+<a class="mre-ql" href="{{ '/resources.html#leadership' | relative_url }}"><i class="fa-solid fa-users" aria-hidden="true"></i><span>Student Leadership</span>→</a>
+<a class="mre-ql" href="{{ '/re-club.html' | relative_url }}"><i class="fa-solid fa-building" aria-hidden="true"></i><span>Join the Aggie RE Club</span>→</a>
+</nav>
+
+<section class="mre-card" id="points" aria-labelledby="points-h">
+<div class="mre-card__hd"><h2 id="points-h">Point Opportunities</h2><button class="mre-link" type="button" id="points-more" hidden></button></div>
+<div id="points-list"></div>
+</section>
+
+<section class="mre-card" id="jobs" aria-labelledby="jobs-h">
+<div class="mre-card__hd"><h2 id="jobs-h">Jobs + Internships</h2><button class="mre-link" type="button" id="jobs-more" hidden></button></div>
+<div id="jobs-list"></div>
+</section>

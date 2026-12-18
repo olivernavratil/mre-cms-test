@@ -1,0 +1,21 @@
+# Link lists around the site.
+job_boards:
+  - { label: "Mays Connect", url: "https://business-mays-tamu.12twenty.com/jobPostings#/jobPostings/index?tab=all" }
+  - { label: "Adventures in CRE", url: "https://www.adventuresincre.com/acrejobs/browse-jobs-list-layout-sample/" }
+  - { label: "Select Leaders", url: "https://www.selectleaders.com/" }
+  - { label: "Hines", url: "https://www.hines.com/careers" }
+  - { label: "AllTheREITJobs", url: "https://www.allthereitjobs.com/jobs" }
+  - { label: "AREN alumni list", url: "https://aggierealestate.aggienetwork.com/membership-application/" }
+academics:
+  - { label: "Standard curriculum", url: "#" }
+  - { label: "Approved electives", url: "#" }
+  - { label: "FINC 671 syllabus", url: "#" }
+  - { label: "Degree plan system", url: "https://ogsdpss.tamu.edu/" }
+  - { label: "Graduation info", url: "https://registrar.tamu.edu/graduation" }
+liaison_kit:
+  - { label: "Speaker info packet", url: "#" }
+  - { label: "Speaker email template", url: "#" }
+  - { label: "Thank-you template", url: "#" }
+good_to_know:
+  - { label: "What to wear: business vs. smart casual", url: "https://careercenter.tamu.edu/current-students/interviews-and-offers/dress-for-success" }
+  - { label: "Replace your name badge (CC Creations)", url: "https://www.cccreationsusa.com" }

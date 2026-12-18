@@ -1,0 +1,12 @@
+{% assign p = include.person %}
+<div class="mre-cc{% if include.mini %} mre-cc--mini{% endif %}">
+<div class="mre-cc__photo">{% if p.photo and p.photo != "" %}<img src="{{ p.photo | relative_url }}" alt="">{% else %}{% assign parts = p.name | split: " " %}{{ parts.first | slice: 0 }}{{ parts.last | slice: 0 }}{% endif %}</div>
+<div class="mre-cc__box">
+<div class="mre-cc__name">{{ p.name }}</div>
+<div class="mre-cc__role">{{ p.role }}</div>
+{% if p.org and p.org != "" %}<div class="mre-cc__org">{{ p.org }}</div>{% endif %}
+{% if p.email != "" or p.link != "" %}<div class="mre-cc__ct">Contact</div>{% endif %}
+{% if p.email and p.email != "" %}<div class="mre-cc__li"><i class="fa-regular fa-envelope" aria-hidden="true"></i><a href="mailto:{{ p.email }}">{{ p.email }}</a></div>{% endif %}
+{% if p.link and p.link != "" %}<div class="mre-cc__li"><i class="fa-regular fa-calendar" aria-hidden="true"></i><a href="{{ p.link }}">{{ p.link_text | default: "Book a time" }}</a></div>{% endif %}
+</div>
+</div>
