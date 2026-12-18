@@ -1,6 +1,810 @@
-# Everything on the program calendar. The home page shows this week (Mon–Sun).
-- { date: 2027-01-18, time: "All day", name: "MLK Day", where: "No classes" }
-- { date: 2027-01-20, time: "11:40 AM", name: "SAMPLE: Internship presentations", where: "WRB 308 · Business professional" }
-- { date: 2027-01-22, time: "9:30 AM", name: "SAMPLE: All-program meeting", where: "ILCB 112", points: true }
-- { date: 2027-01-25, time: "12:40 PM", name: "SAMPLE: ARGUS session 1", where: "ILCB 112 · Smart casual" }
-- { date: 2027-01-29, time: "9:30 AM", name: "Speaker Series", where: "ILCB 112 · Professional", points: true }
+# AUTO-GENERATED from the MRE Outlook calendar. Do not edit here; add events in Outlook.
+# Updated by .github/workflows/sync-calendar.yml
+- date: 2026-10-08
+  time: "7:00 PM"
+  name: "Teel Valuation Group Happy Hour (MRE)"
+  where: "The Stella Hotel"
+  points: false
+  note: "Company happy hour for MRE students. End time assumed."
+  link: ""
+  speaker: false
+- date: 2026-10-09
+  time: "9:00 AM"
+  name: "Points Opp: Recruiting Tabling (before Speaker Series)"
+  where: "ILCB 112"
+  points: true
+  note: "OPTIONAL points opportunity. Sign up in the FINC 671 Point Opportunities sheet."
+  link: ""
+  speaker: false
+- date: 2026-10-09
+  time: "11:00 AM"
+  name: "Speaker Lunch: Transwestern"
+  where: "The University Club @ Rudder Tower"
+  points: false
+  note: "Lunch for the assigned student group only. Business professional."
+  link: ""
+  speaker: true
+- date: 2026-10-09
+  time: "12:40 PM"
+  name: "Speaker Series: Transwestern"
+  where: "ILCB 112"
+  points: false
+  note: "FINC 671 Speaker Series (1st and 2nd semesters). Professional dress."
+  link: ""
+  speaker: true
+- date: 2026-10-12
+  time: "All day"
+  name: "Points Opp: Storage Unit Run"
+  where: ""
+  points: true
+  note: "OPTIONAL points opportunity. Sign up in the FINC 671 Point Opportunities sheet."
+  link: ""
+  speaker: false
+- date: 2026-10-12
+  time: "12:40 PM"
+  name: "Career Committee: Valuation"
+  where: "ILCB 112"
+  points: false
+  note: "FINC 671 Monday. Smart casual. Attend if you are on this committee."
+  link: ""
+  speaker: false
+- date: 2026-10-12
+  time: "2:20 PM"
+  name: "Career Committee: Development"
+  where: "ILCB 112"
+  points: false
+  note: "FINC 671 Monday. Smart casual. Attend if you are on this committee."
+  link: ""
+  speaker: false
+- date: 2026-10-13
+  time: "6:00 PM"
+  name: "Sago Capital / MRE Student Dinner"
+  where: "Cocanougher Center, Wehner"
+  points: false
+  note: "Catered dinner with Sago."
+  link: ""
+  speaker: false
+- date: 2026-10-14
+  time: "9:00 AM"
+  name: "Points Opp: Recruiting Tabling"
+  where: "ILCB 112"
+  points: true
+  note: "OPTIONAL points opportunity. Sign up in the FINC 671 Point Opportunities sheet."
+  link: ""
+  speaker: false
+- date: 2026-10-14
+  time: "12:00 PM"
+  name: "LPA Lunch & Learn (Lowery Property Advisors)"
+  where: "Cocanougher Center, Mays"
+  points: false
+  note: "Register on Mays Connect by Tue Oct 13."
+  link: ""
+  speaker: false
+- date: 2026-10-16
+  time: "9:00 AM"
+  name: "Points Opp: Recruiting Tabling (before Speaker Series)"
+  where: "ILCB 112"
+  points: true
+  note: "OPTIONAL points opportunity. Sign up in the FINC 671 Point Opportunities sheet."
+  link: ""
+  speaker: false
+- date: 2026-10-16
+  time: "11:00 AM"
+  name: "Speaker Lunch: Caldwell Companies"
+  where: "The University Club @ Rudder Tower"
+  points: false
+  note: "Lunch for the assigned student group only. Business professional."
+  link: ""
+  speaker: true
+- date: 2026-10-16
+  time: "12:40 PM"
+  name: "Speaker Series: Caldwell Companies"
+  where: "ILCB 112"
+  points: false
+  note: "FINC 671 Speaker Series (1st and 2nd semesters). Professional dress."
+  link: ""
+  speaker: true
+- date: 2026-10-17
+  time: "9:00 AM"
+  name: "Aggie Real Estate Tailgate vs. The Citadel"
+  where: "Aggie Park"
+  points: false
+  note: "Sponsor: Caldwell. Kickoff 12:00 PM, tailgate runs 3 hours before."
+  link: ""
+  speaker: false
+- date: 2026-10-19
+  time: "12:40 PM"
+  name: "ARGUS Session #1"
+  where: "ILCB 112"
+  points: false
+  note: "FINC 671 Monday. Smart casual. Required for 2nd and 3rd semesters."
+  link: ""
+  speaker: false
+- date: 2026-10-23
+  time: "11:00 AM"
+  name: "10/23 reservation confirmation for The University Club"
+  where: ""
+  points: false
+  note: "________________________________ From: The University Club <no-reply@opentable."
+  link: "https://urldefense.com/v3/__http://links.opentable.com/ls/click?upn=u001.Xw1UZFgFVf2urHUB4IssFijfMnOEnJICdXKd5LVVmf2QXtsIz2o5h2NpM5SuhiAQX4FcrAVTUxukXpGchxG3mwHPZBZlQBFflR1MV-2FnPP2PhcdrqjXcqmPXkvROfqNECLyEu53n7DksuZuv46Ro-2BSw-3D-3DtcNk_8bLpGzlJi-2FImFJIrezXZpbUmyM7ImEbSbeBx1-2B4jNIO-2F7-2BhnDxBG0CBSmjZLDGMHQ-2FPQeEO9muBiUmchVyQJk97bPFV-2F54-2BnEUXOYoJMwJg-2BqSflNtiZ-2BZuGTWt5hwjGbGMqCWpz9XXXDMVgvcCnMBL-2FVCtS3lpN9AuECnhQeN42FhaB3hSGUUG3CQtVOdaIRK4voXDF2IXsCD3OvvhwtRdiqsGjM-2BT2mH-2BuQd8HLux9xsuhn9tQqVhVEXBaVlASMAtFB6trQ1pzO9SHm-2FhHaQJILD7mOKu2Sa2EAidYvVpZIMRg-2Ft-2FaU916UP21fKUvL8bL0JB0IikmDrQ2nvk6vcyzciIDwze0NheB3QyhTOFVaoWy-2BmpLDTXmc4tCHn8S-2BJfH6H2b9lCY1bVtF5ZJiSqhZwyH3mAnEV4jsxzvxA147YDzCZf4L5NoBokdDNrnH1EoEt9roEeKQlPD-2FNVwqNIlnKnWF4Qg8XHrwNnnuQqw7Mh8AC06FYROZQ8Q-2FrTVtSQ10n8qRWOgM-2FbctNiiKzddEa-2BpypUB63GfzUBaMGvC54rkMyx4Sc6TyXbFalIGixRO66s3eb5OCN-2FicpnZQYkePsdkRCXwywcsQEDvo5U-3D__;!!KwNVnqRv!CDdhJ-nqH_wj-BKaPyRaLY54v18bbWiutyVkZKM22pknN7YW1RK3kFx6A7I_Ns7G1lLVTu344W90XEHR4XejHck$"
+  speaker: false
+- date: 2026-10-23
+  time: "11:00 AM"
+  name: "Speaker Lunch: Lowery Property Advisors"
+  where: "The University Club @ Rudder Tower"
+  points: false
+  note: "Lunch for the assigned student group only. Business professional."
+  link: ""
+  speaker: true
+- date: 2026-10-23
+  time: "12:40 PM"
+  name: "Speaker Series: Lowery Property Advisors"
+  where: "ILCB 112"
+  points: false
+  note: "FINC 671 Speaker Series (1st and 2nd semesters). Professional dress."
+  link: ""
+  speaker: true
+- date: 2026-10-26
+  time: "12:40 PM"
+  name: "ARGUS Session #2"
+  where: "ILCB 112"
+  points: false
+  note: "FINC 671 Monday. Smart casual. Required for 2nd and 3rd semesters."
+  link: ""
+  speaker: false
+- date: 2026-10-30
+  time: "11:00 AM"
+  name: "Speaker Lunch: TMRS"
+  where: "The University Club @ Rudder Tower"
+  points: false
+  note: "Lunch for the assigned student group only. Business professional."
+  link: ""
+  speaker: true
+- date: 2026-10-30
+  time: "12:40 PM"
+  name: "Speaker Series: Texas Municipal Retirement System (TMRS)"
+  where: "ILCB 112"
+  points: false
+  note: "FINC 671 Speaker Series (1st and 2nd semesters). Professional dress."
+  link: ""
+  speaker: true
+- date: 2026-11-02
+  time: "12:40 PM"
+  name: "ARGUS Session #3"
+  where: "ILCB 112"
+  points: false
+  note: "FINC 671 Monday. Smart casual. Required for 2nd and 3rd semesters."
+  link: ""
+  speaker: false
+- date: 2026-11-06
+  time: "11:00 AM"
+  name: "Speaker Lunch: Koch Real Estate Investments"
+  where: "The University Club @ Rudder Tower"
+  points: false
+  note: "Lunch for the assigned student group only. Business professional."
+  link: ""
+  speaker: true
+- date: 2026-11-06
+  time: "12:40 PM"
+  name: "Speaker Series: Koch Real Estate Investments"
+  where: "ILCB 112"
+  points: false
+  note: "FINC 671 Speaker Series (1st and 2nd semesters). Professional dress."
+  link: ""
+  speaker: true
+- date: 2026-11-09
+  time: "12:40 PM"
+  name: "ARGUS Session #4"
+  where: "ILCB 112"
+  points: false
+  note: "FINC 671 Monday. Smart casual. Required for 2nd and 3rd semesters."
+  link: ""
+  speaker: false
+- date: 2026-11-12
+  time: "5:15 PM"
+  name: "Career Exploration Night (MRE table)"
+  where: "Rudder Theater / Memorial Student Center"
+  points: true
+  note: "Event 6-8 PM. Table setup 5:15 PM, clean-up by 8:15 PM. Offer as a points opportunity."
+  link: ""
+  speaker: false
+- date: 2026-11-12
+  time: "5:15 PM"
+  name: "Points Opp: Recruiting Tabling (Career Exploration Night)"
+  where: "MSC"
+  points: true
+  note: "OPTIONAL points opportunity. Sign up in the FINC 671 Point Opportunities sheet."
+  link: ""
+  speaker: false
+- date: 2026-11-13
+  time: "11:00 AM"
+  name: "Speaker Lunch: Wells Fargo"
+  where: "The University Club @ Rudder Tower"
+  points: false
+  note: "Lunch for the assigned student group only. Business professional."
+  link: ""
+  speaker: true
+- date: 2026-11-13
+  time: "12:40 PM"
+  name: "Speaker Series: Wells Fargo (Finance)"
+  where: "ILCB 112"
+  points: false
+  note: "FINC 671 Speaker Series (1st and 2nd semesters). Professional dress."
+  link: ""
+  speaker: true
+- date: 2026-11-14
+  time: "All day"
+  name: "Aggie Real Estate Tailgate vs. Tennessee"
+  where: "Aggie Park"
+  points: false
+  note: "Sponsor: Wells Fargo. Kickoff time not yet set (placeholder noon)."
+  link: ""
+  speaker: false
+- date: 2026-11-16
+  time: "12:40 PM"
+  name: "ARGUS Certification Exam"
+  where: "ILCB 112"
+  points: false
+  note: "FINC 671 Monday. 2nd semesters take the AE certification exam in class."
+  link: ""
+  speaker: false
+- date: 2026-11-20
+  time: "11:00 AM"
+  name: "Speaker Lunch: JLL"
+  where: "The University Club @ Rudder Tower"
+  points: false
+  note: "Lunch for the assigned student group only. Business professional."
+  link: ""
+  speaker: true
+- date: 2026-11-20
+  time: "12:40 PM"
+  name: "Speaker Series: JLL Industrial Brokerage"
+  where: "ILCB 112"
+  points: false
+  note: "FINC 671 Speaker Series (1st and 2nd semesters). Professional dress."
+  link: ""
+  speaker: true
+- date: 2026-11-23
+  time: "12:40 PM"
+  name: "FINC 671 Monday (TBD)"
+  where: ""
+  points: false
+  note: "Syllabus lists this Monday as TBD. Hold the block."
+  link: ""
+  speaker: false
+- date: 2026-11-27
+  time: "3:30 PM"
+  name: "Aggie Real Estate Tailgate vs. Texas"
+  where: "Aggie Park"
+  points: false
+  note: "Sponsor: Signorelli. Rivalry game. Kickoff 6:30 PM, tailgate runs 3 hours before."
+  link: ""
+  speaker: false
+- date: 2026-11-30
+  time: "12:40 PM"
+  name: "FINC 671 Monday (TBD)"
+  where: ""
+  points: false
+  note: "Syllabus lists this Monday as TBD. Hold the block."
+  link: ""
+  speaker: false
+- date: 2026-12-03
+  time: "All day"
+  name: "FINC 671 Last Day of Classes - Points Due"
+  where: ""
+  points: true
+  note: "Service hours, program participation and activities points due."
+  link: ""
+  speaker: false
+- date: 2026-12-05
+  time: "6:00 PM"
+  name: "End of Semester / Graduation Celebration"
+  where: "Astin Mansion (506 W 26th St, Bryan, TX 77803, United States)"
+  points: false
+  note: ""
+  link: ""
+  speaker: false
+- date: 2026-12-07
+  time: "All day"
+  name: "Final Exams"
+  where: ""
+  points: false
+  note: ""
+  link: ""
+  speaker: false
+- date: 2026-12-08
+  time: "All day"
+  name: "Final Exams"
+  where: ""
+  points: false
+  note: ""
+  link: ""
+  speaker: false
+- date: 2026-12-09
+  time: "All day"
+  name: "Final Exams"
+  where: ""
+  points: false
+  note: ""
+  link: ""
+  speaker: false
+- date: 2026-12-10
+  time: "All day"
+  name: "Final Exams"
+  where: ""
+  points: false
+  note: ""
+  link: ""
+  speaker: false
+- date: 2026-12-11
+  time: "All day"
+  name: "Commencement"
+  where: ""
+  points: false
+  note: ""
+  link: ""
+  speaker: false
+- date: 2026-12-12
+  time: "All day"
+  name: "Commencement"
+  where: ""
+  points: false
+  note: ""
+  link: ""
+  speaker: false
+- date: 2027-01-11
+  time: "All day"
+  name: "MRE New Student Orientation"
+  where: ""
+  points: false
+  note: "1st semesters. Detailed schedule to follow."
+  link: ""
+  speaker: false
+- date: 2027-01-12
+  time: "All day"
+  name: "MRE New Student Orientation"
+  where: ""
+  points: false
+  note: "1st semesters. Detailed schedule to follow."
+  link: ""
+  speaker: false
+- date: 2027-01-13
+  time: "All day"
+  name: "MRE New Student Orientation"
+  where: ""
+  points: false
+  note: "1st semesters. Detailed schedule to follow."
+  link: ""
+  speaker: false
+- date: 2027-01-14
+  time: "All day"
+  name: "MRE New Student Orientation"
+  where: ""
+  points: false
+  note: "1st semesters. Detailed schedule to follow."
+  link: ""
+  speaker: false
+- date: 2027-01-18
+  time: "All day"
+  name: "No Class: MLK Day"
+  where: ""
+  points: false
+  note: ""
+  link: ""
+  speaker: false
+- date: 2027-01-19
+  time: "All day"
+  name: "First Day of Classes"
+  where: ""
+  points: false
+  note: ""
+  link: ""
+  speaker: false
+- date: 2027-01-20
+  time: "11:40 AM"
+  name: "Internship Presentations"
+  where: "WRB 308"
+  points: false
+  note: "All semesters. Dress: business casual."
+  link: ""
+  speaker: false
+- date: 2027-01-22
+  time: "9:30 AM"
+  name: "All-Program Meeting"
+  where: "ILCB 112"
+  points: false
+  note: "All semesters. Dress: business casual."
+  link: ""
+  speaker: false
+- date: 2027-01-27
+  time: "11:40 AM"
+  name: "Career Committee Intro Meeting"
+  where: ""
+  points: false
+  note: "All semesters. All committees meet at a place of their choice."
+  link: ""
+  speaker: false
+- date: 2027-01-29
+  time: "9:30 AM"
+  name: "Speaker Series"
+  where: "ILCB 112"
+  points: false
+  note: "1st and 2nd semesters. Dress: professional. Nameplates required."
+  link: ""
+  speaker: true
+- date: 2027-02-03
+  time: "11:40 AM"
+  name: "Career Committee: Finance"
+  where: "WRB 308"
+  points: false
+  note: "Dress: business casual."
+  link: ""
+  speaker: false
+- date: 2027-02-03
+  time: "1:10 PM"
+  name: "Career Committee: Brokerage"
+  where: "WRB 308"
+  points: false
+  note: "Dress: business casual."
+  link: ""
+  speaker: false
+- date: 2027-02-05
+  time: "9:30 AM"
+  name: "Speaker Series"
+  where: "ILCB 112"
+  points: false
+  note: "1st and 2nd semesters. Dress: professional. Nameplates required."
+  link: ""
+  speaker: true
+- date: 2027-02-10
+  time: "11:40 AM"
+  name: "Career Committee: Valuation"
+  where: "WRB 308"
+  points: false
+  note: "Dress: business casual."
+  link: ""
+  speaker: false
+- date: 2027-02-10
+  time: "1:10 PM"
+  name: "Career Committee: Development"
+  where: "WRB 308"
+  points: false
+  note: "Dress: business casual."
+  link: ""
+  speaker: false
+- date: 2027-02-12
+  time: "9:30 AM"
+  name: "Speaker Series"
+  where: "ILCB 112"
+  points: false
+  note: "1st and 2nd semesters. Dress: professional. Nameplates required."
+  link: ""
+  speaker: true
+- date: 2027-02-17
+  time: "11:40 AM"
+  name: "Career Committee: Finance"
+  where: "WRB 308"
+  points: false
+  note: "Dress: business casual."
+  link: ""
+  speaker: false
+- date: 2027-02-17
+  time: "1:10 PM"
+  name: "Career Committee: Brokerage"
+  where: "WRB 308"
+  points: false
+  note: "Dress: business casual."
+  link: ""
+  speaker: false
+- date: 2027-02-18
+  time: "All day"
+  name: "MRE Field Trip: Dallas"
+  where: "Dallas, TX"
+  points: false
+  note: "2nd and 3rd semesters (mandatory). No regular Friday class 2/19."
+  link: ""
+  speaker: false
+- date: 2027-02-19
+  time: "All day"
+  name: "MRE Field Trip: Dallas"
+  where: "Dallas, TX"
+  points: false
+  note: "2nd and 3rd semesters (mandatory). No regular Friday class 2/19."
+  link: ""
+  speaker: false
+- date: 2027-02-20
+  time: "All day"
+  name: "MRE Field Trip: Dallas"
+  where: "Dallas, TX"
+  points: false
+  note: "2nd and 3rd semesters (mandatory). No regular Friday class 2/19."
+  link: ""
+  speaker: false
+- date: 2027-02-24
+  time: "11:40 AM"
+  name: "Career Committee: Valuation"
+  where: "WRB 308"
+  points: false
+  note: "Dress: business casual."
+  link: ""
+  speaker: false
+- date: 2027-02-24
+  time: "1:10 PM"
+  name: "Career Committee: Development"
+  where: "WRB 308"
+  points: false
+  note: "Dress: business casual."
+  link: ""
+  speaker: false
+- date: 2027-02-26
+  time: "9:30 AM"
+  name: "Speaker Series"
+  where: "ILCB 112"
+  points: false
+  note: "1st and 2nd semesters. Dress: professional. Nameplates required."
+  link: ""
+  speaker: true
+- date: 2027-03-03
+  time: "11:40 AM"
+  name: "Program Time (topic TBA)"
+  where: "WRB 308"
+  points: false
+  note: "Keep Wednesdays 11:40 AM to 2:30 PM open."
+  link: ""
+  speaker: false
+- date: 2027-03-05
+  time: "9:30 AM"
+  name: "Speaker Series"
+  where: "ILCB 112"
+  points: false
+  note: "1st and 2nd semesters. Dress: professional. Nameplates required."
+  link: ""
+  speaker: true
+- date: 2027-03-10
+  time: "11:40 AM"
+  name: "Program Time (topic TBA)"
+  where: "WRB 308"
+  points: false
+  note: "Keep Wednesdays 11:40 AM to 2:30 PM open."
+  link: ""
+  speaker: false
+- date: 2027-03-12
+  time: "9:30 AM"
+  name: "Speaker Series"
+  where: "ILCB 112"
+  points: false
+  note: "1st and 2nd semesters. Dress: professional. Nameplates required."
+  link: ""
+  speaker: true
+- date: 2027-03-15
+  time: "All day"
+  name: "No Class: Spring Break"
+  where: ""
+  points: false
+  note: ""
+  link: ""
+  speaker: false
+- date: 2027-03-16
+  time: "All day"
+  name: "No Class: Spring Break"
+  where: ""
+  points: false
+  note: ""
+  link: ""
+  speaker: false
+- date: 2027-03-17
+  time: "All day"
+  name: "No Class: Spring Break"
+  where: ""
+  points: false
+  note: ""
+  link: ""
+  speaker: false
+- date: 2027-03-18
+  time: "All day"
+  name: "No Class: Spring Break"
+  where: ""
+  points: false
+  note: ""
+  link: ""
+  speaker: false
+- date: 2027-03-19
+  time: "All day"
+  name: "No Class: Spring Break"
+  where: ""
+  points: false
+  note: ""
+  link: ""
+  speaker: false
+- date: 2027-03-24
+  time: "11:40 AM"
+  name: "ARGUS Session #1"
+  where: "WRB 308"
+  points: false
+  note: "2nd and 3rd semesters. Dress: business casual."
+  link: ""
+  speaker: false
+- date: 2027-03-26
+  time: "All day"
+  name: "No Class: Reading Day"
+  where: ""
+  points: false
+  note: ""
+  link: ""
+  speaker: false
+- date: 2027-03-31
+  time: "11:40 AM"
+  name: "ARGUS Session #2"
+  where: "WRB 308"
+  points: false
+  note: "2nd and 3rd semesters. Dress: business casual."
+  link: ""
+  speaker: false
+- date: 2027-04-02
+  time: "All day"
+  name: "AREN Conference (tentative)"
+  where: ""
+  points: false
+  note: "Tentative. Dress: professional. Location TBD. No Speaker Series."
+  link: ""
+  speaker: false
+- date: 2027-04-07
+  time: "11:40 AM"
+  name: "ARGUS Session #3"
+  where: "WRB 308"
+  points: false
+  note: "2nd and 3rd semesters. Dress: business casual."
+  link: ""
+  speaker: false
+- date: 2027-04-09
+  time: "9:30 AM"
+  name: "Speaker Series"
+  where: "ILCB 112"
+  points: false
+  note: "1st and 2nd semesters. Dress: professional. Nameplates required."
+  link: ""
+  speaker: true
+- date: 2027-04-14
+  time: "11:40 AM"
+  name: "ARGUS Session #4"
+  where: "WRB 308"
+  points: false
+  note: "2nd and 3rd semesters. Dress: business casual."
+  link: ""
+  speaker: false
+- date: 2027-04-16
+  time: "9:30 AM"
+  name: "Speaker Series"
+  where: "ILCB 112"
+  points: false
+  note: "1st and 2nd semesters. Dress: professional. Nameplates required."
+  link: ""
+  speaker: true
+- date: 2027-04-21
+  time: "11:40 AM"
+  name: "ARGUS Certification Exam"
+  where: "WRB 308"
+  points: false
+  note: "2nd semesters. Dress: business casual."
+  link: ""
+  speaker: false
+- date: 2027-04-23
+  time: "9:30 AM"
+  name: "Speaker Series"
+  where: "ILCB 112"
+  points: false
+  note: "1st and 2nd semesters. Dress: professional. Nameplates required."
+  link: ""
+  speaker: true
+- date: 2027-04-28
+  time: "11:40 AM"
+  name: "Program Time (topic TBA)"
+  where: "WRB 308"
+  points: false
+  note: "Keep Wednesdays 11:40 AM to 2:30 PM open."
+  link: ""
+  speaker: false
+- date: 2027-04-30
+  time: "9:30 AM"
+  name: "Speaker Series"
+  where: "ILCB 112"
+  points: false
+  note: "1st and 2nd semesters. Dress: professional. Nameplates required."
+  link: ""
+  speaker: true
+- date: 2027-05-04
+  time: "All day"
+  name: "Last Day of Classes"
+  where: ""
+  points: true
+  note: "FINC 671 points and career prep deadline."
+  link: ""
+  speaker: false
+- date: 2027-05-05
+  time: "All day"
+  name: "No Class: Reading Day"
+  where: ""
+  points: false
+  note: ""
+  link: ""
+  speaker: false
+- date: 2027-05-06
+  time: "All day"
+  name: "Final Exams"
+  where: ""
+  points: false
+  note: ""
+  link: ""
+  speaker: false
+- date: 2027-05-07
+  time: "All day"
+  name: "Final Exams"
+  where: ""
+  points: false
+  note: ""
+  link: ""
+  speaker: false
+- date: 2027-05-08
+  time: "All day"
+  name: "Final Exams"
+  where: ""
+  points: false
+  note: ""
+  link: ""
+  speaker: false
+- date: 2027-05-09
+  time: "All day"
+  name: "Final Exams"
+  where: ""
+  points: false
+  note: ""
+  link: ""
+  speaker: false
+- date: 2027-05-10
+  time: "All day"
+  name: "Final Exams"
+  where: ""
+  points: false
+  note: ""
+  link: ""
+  speaker: false
+- date: 2027-05-11
+  time: "All day"
+  name: "Final Exams"
+  where: ""
+  points: false
+  note: ""
+  link: ""
+  speaker: false
+- date: 2027-05-12
+  time: "All day"
+  name: "Commencement"
+  where: ""
+  points: false
+  note: ""
+  link: ""
+  speaker: false
+- date: 2027-05-13
+  time: "All day"
+  name: "Commencement"
+  where: ""
+  points: false
+  note: ""
+  link: ""
+  speaker: false
+- date: 2027-05-14
+  time: "All day"
+  name: "Commencement"
+  where: ""
+  points: false
+  note: ""
+  link: ""
+  speaker: false
+- date: 2027-05-15
+  time: "All day"
+  name: "Commencement"
+  where: ""
+  points: false
+  note: ""
+  link: ""
+  speaker: false
